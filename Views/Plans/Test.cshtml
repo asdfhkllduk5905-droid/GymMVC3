@@ -1,0 +1,45 @@
+﻿    @{
+    // c# code
+    int age = 21;
+    string PageTitle = "Plans";
+    List<int> numbers = new List<int>() { 1, 2, 3, 4, 5, 6, 7 };
+
+
+}
+
+
+    <h1>This is Test Page For Plans</h1>
+    <h1>@age</h1>
+    <h1>@age + 1</h1>
+    <h1>@(age + 1)</h1>
+
+
+    @if (age > 18)
+    {
+        <p> Adult</p>  
+    }
+    else
+    {
+        <p> Manor</p>
+    }
+    @foreach (var item in numbers)
+    {
+        <p> @item</p>
+
+    }
+    <a  asp-controller="Home" asp-action="Index" asp-route-id="1" >Home</a>
+
+<environment include="Development">
+    <p>This content appears only in Development environment</p>
+    </environment>
+
+    
+<environment exclude="Development">
+    <p>This content appears outside Development environment</p>
+    </environment>
+    
+
+
+
+    </body>
+</html>
